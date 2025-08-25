@@ -76,7 +76,7 @@ class _MyHomePageState extends State<MyHomePage> {
     await flutterLocalNotificationsPlugin.zonedSchedule(
       0, // Notification ID
       'Scheduled Notification',
-      'This was scheduled with the old app version.',
+      'This was scheduled with the new app version.',
       scheduledDate,
       const NotificationDetails(
         android: AndroidNotificationDetails(
@@ -88,7 +88,6 @@ class _MyHomePageState extends State<MyHomePage> {
         ),
       ),
       androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
-      uiLocalNotificationDateInterpretation: UILocalNotificationDateInterpretation.absoluteTime,
     );
 
     setState(() {
